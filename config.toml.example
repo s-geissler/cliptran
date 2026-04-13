@@ -1,0 +1,4 @@
+api_key = "your-deepL-api-key"
+languages = ["EN", "DE"]
+display_server = "auto"  # "auto", "x11", or "wayland"
+log_level = "info"      # "debug", "info", "warn", "error"
